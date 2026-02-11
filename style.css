@@ -1,0 +1,24 @@
+p {
+background-color: wheat;
+padding: 12px;
+font-size: 20px;
+font-family: Helvetica;
+}
+
+div{
+    height:100px;
+    width:100px;
+    background-color:lightgreen;
+}
+
+#box2 {
+     height:100px;
+    width:100px;
+    background-color:lightblue;
+}
+
+.box3 {
+     height:100px;
+    width:100px;
+    background-color:cyan;
+}
